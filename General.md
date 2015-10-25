@@ -1,7 +1,7 @@
 App name ： iRun
 Team ：
 负责人：孙梓佳  326266235@qq.com
-教练：梁业宏    lyh916@qq,com
+教练：梁业宏    lyh916@qq.com
 成员：林靖然    954381752@qq.com
 陈勇铭
 Short description of the app ：
