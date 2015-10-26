@@ -1,5 +1,8 @@
 第一轮
 
+
+
+
 1、 What did I accomplished since the last Scrum?
 
 （1）搭载统一的开发环境
@@ -30,6 +33,9 @@
 
 第二轮
 
+
+
+
 1、 What did I accomplished since the last Scrum?
 
 （1）实现计时器，进度条
@@ -59,6 +65,9 @@
 
 
 第三轮
+
+
+
 
 
 1、 What did I accomplished since the last Scrum?
