@@ -25,9 +25,7 @@ Short description of the app ：
 
 3. 创新添加天气预报，用户再也不用担心运动过程就遇到狂风细雨。
 
-Product Backlog:
 
-将地图功能与游戏联系起来 
 
 Process description：
 
