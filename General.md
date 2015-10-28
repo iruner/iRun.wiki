@@ -33,4 +33,8 @@ Process description：
 
 Communications：
 
-每隔两周的周日晚开一次会议
+每隔两周的周日晚开一次会议,进行当面交流，也会通过QQ来联系。
+
+Tools：
+
+eclipse、android studio、github for windows和QQ
